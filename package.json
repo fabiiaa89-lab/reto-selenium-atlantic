@@ -1,0 +1,17 @@
+{
+  "type": "commonjs",
+  "scripts": {
+  "test": "npx tsc && node dist/tests/login.test.js"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/selenium-webdriver": "^4.35.7",
+    "chromedriver": "^159.0.1",
+    "selenium-webdriver": "^4.55.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^7.0.2"
+  },
+  "allowScripts": {
+    "chromedriver@159.0.1": true
+  }
+}
